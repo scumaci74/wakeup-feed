@@ -6,7 +6,7 @@
     <description>Feed RSS personale non ufficiale di Wake Up di Repubblica.</description>
     <language>it-IT</language>
     <copyright>Contenuti GEDI / la Repubblica</copyright>
-    <lastBuildDate>Fri, 27 Nov 2026 07:15:39 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 09:30:56 +0000</lastBuildDate>
     <itunes:author>Antonio Fraschilla</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -18,13 +18,23 @@
       <link>https://www.repubblica.it/rubriche/wake-up/2026/11/23/rubrica/wake_up_-_la_rassegna_che_sveglia_gli_italiani-425738372/</link>
     </image>
     <item>
+      <title>Vox si prende Spagna, messaggio all'Italia: i disagi su casa e povertà da Madrid a Roma</title>
+      <description>Vox si prende Spagna, messaggio all'Italia: i disagi su casa e povertà da Madrid a Roma</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">rep-locali:audio:425760087</guid>
+      <itunes:author>Antonio Fraschilla</itunes:author>
+      <itunes:duration>00:22:16</itunes:duration>
+      <itunes:image href="https://www.repstatic.it/video/photo/2026/11/30/1363113/1363113-thumb-spotify-800-wakeup_3011_podcast.jpg" />
+      <enclosure url="https://media.gedidigital.it/repubblicatv/file/2026/11/30/1363113/1363113-mp3-audio-128-wakeup_3011_podcast.mp3" type="audio/mpeg" />
+    </item>
+    <item>
       <title>Le guerre nel mondo sempre più vicine all'Italia all'insaputa del governo</title>
       <description>Le guerre nel mondo sempre più vicine all'Italia all'insaputa del governo</description>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="false">rep-locali:audio:425753844</guid>
       <itunes:author>Antonio Fraschilla</itunes:author>
       <itunes:duration>00:23:26</itunes:duration>
-      <itunes:image href="https://www.repstatic.it/video/photo/2026/11/27/1361941/1361941-thumb-spotify-800-wakeup_2711_podcast.jpg" />
+      <itunes:image href="https://www.repstatic.it/video/photo/2026/11/27/1361941/1361941-thumb-spotify-800-tappo_audio.jpg" />
       <enclosure url="https://media.gedidigital.it/repubblicatv/file/2026/11/27/1361941/1361941-mp3-audio-128-wakeup_2711_podcast.mp3" type="audio/mpeg" />
     </item>
     <item>
@@ -34,7 +44,7 @@
       <guid isPermaLink="false">rep-locali:audio:425750940</guid>
       <itunes:author>Antonio Fraschilla</itunes:author>
       <itunes:duration>00:24:43</itunes:duration>
-      <itunes:image href="https://www.repstatic.it/video/photo/2026/11/26/1361359/1361359-thumb-spotify-800-wakeup_2611_podcast.jpg" />
+      <itunes:image href="https://www.repstatic.it/video/photo/2026/11/26/1361359/1361359-thumb-spotify-800-tappo_audio.jpg" />
       <enclosure url="https://media.gedidigital.it/repubblicatv/file/2026/11/26/1361359/1361359-mp3-audio-128-wakeup_2611_podcast.mp3" type="audio/mpeg" />
     </item>
     <item>
@@ -44,7 +54,7 @@
       <guid isPermaLink="false">rep-locali:audio:425748158</guid>
       <itunes:author>Antonio Fraschilla</itunes:author>
       <itunes:duration>00:23:08</itunes:duration>
-      <itunes:image href="https://www.repstatic.it/video/photo/2026/11/25/1360808/1360808-thumb-spotify-800-wakeup_2511_podcast.jpg" />
+      <itunes:image href="https://www.repstatic.it/video/photo/2026/11/25/1360808/1360808-thumb-spotify-800-tappo_audio.jpg" />
       <enclosure url="https://media.gedidigital.it/repubblicatv/file/2026/11/25/1360808/1360808-mp3-audio-128-wakeup_2511_podcast.mp3" type="audio/mpeg" />
     </item>
     <item>
@@ -54,7 +64,7 @@
       <guid isPermaLink="false">rep-locali:audio:425745476</guid>
       <itunes:author>Antonio Fraschilla</itunes:author>
       <itunes:duration>00:22:47</itunes:duration>
-      <itunes:image href="https://www.repstatic.it/video/photo/2026/11/24/1360311/1360311-thumb-spotify-800-wakeup_241126_podcast.jpg" />
+      <itunes:image href="https://www.repstatic.it/video/photo/2026/11/24/1360311/1360311-thumb-spotify-800-tappo_audio.jpg" />
       <enclosure url="https://media.gedidigital.it/repubblicatv/file/2026/11/24/1360311/1360311-mp3-audio-128-wakeup_241126_podcast.mp3" type="audio/mpeg" />
     </item>
     <item>
@@ -64,7 +74,7 @@
       <guid isPermaLink="false">rep-locali:audio:425743054</guid>
       <itunes:author>Antonio Fraschilla</itunes:author>
       <itunes:duration>00:21:20</itunes:duration>
-      <itunes:image href="https://www.repstatic.it/video/photo/2026/11/23/1359831/1359831-thumb-spotify-800-wakeup_2311_podcast.jpg" />
+      <itunes:image href="https://www.repstatic.it/video/photo/2026/11/23/1359831/1359831-thumb-spotify-800-tappo_audio.jpg" />
       <enclosure url="https://media.gedidigital.it/repubblicatv/file/2026/11/23/1359831/1359831-mp3-audio-128-wakeup_2311_podcast.mp3" type="audio/mpeg" />
     </item>
   </channel>
