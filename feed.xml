@@ -6,7 +6,7 @@
     <description>Feed RSS personale non ufficiale di Wake Up di Repubblica.</description>
     <language>it-IT</language>
     <copyright>Contenuti GEDI / la Repubblica</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 07:15:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:15:37 +0000</lastBuildDate>
     <itunes:author>Antonio Fraschilla</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -17,6 +17,16 @@
       <title>Wake Up - La rassegna che sveglia gli italiani</title>
       <link>https://www.repubblica.it/rubriche/wake-up/2026/11/23/rubrica/wake_up_-_la_rassegna_che_sveglia_gli_italiani-425738372/</link>
     </image>
+    <item>
+      <title>La minaccia dell'Ai e il paradosso degli allarmi lanciati da chi dovrebbe controllarla</title>
+      <description>La minaccia dell'Ai e il paradosso degli allarmi lanciati da chi dovrebbe controllarla</description>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">rep-locali:audio:425770763</guid>
+      <itunes:author>Antonio Fraschilla</itunes:author>
+      <itunes:duration>00:20:45</itunes:duration>
+      <itunes:image href="https://www.repstatic.it/video/photo/2026/12/04/1365238/1365238-thumb-spotify-800-wakeup_0412_podcast.jpg" />
+      <enclosure url="https://media.gedidigital.it/repubblicatv/file/2026/12/04/1365238/1365238-mp3-audio-128-wakeup_0412_podcast.mp3" type="audio/mpeg" />
+    </item>
     <item>
       <title>il centrodestra lancia il condono mentre arriva l'inverno più caro della storia per le bollette</title>
       <description>il centrodestra lancia il condono mentre arriva l'inverno più caro della storia per le bollette</description>
