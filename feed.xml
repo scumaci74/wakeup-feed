@@ -6,7 +6,7 @@
     <description>Feed RSS personale non ufficiale di Wake Up di Repubblica.</description>
     <language>it-IT</language>
     <copyright>Contenuti GEDI / la Repubblica</copyright>
-    <lastBuildDate>Mon, 07 Dec 2026 07:15:36 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 07:15:37 +0000</lastBuildDate>
     <itunes:author>Antonio Fraschilla</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -17,6 +17,16 @@
       <title>Wake Up - La rassegna che sveglia gli italiani</title>
       <link>https://www.repubblica.it/rubriche/wake-up/2026/11/23/rubrica/wake_up_-_la_rassegna_che_sveglia_gli_italiani-425738372/</link>
     </image>
+    <item>
+      <title>Giorgetti evoca la crisi a breve dell'Ia e le conseguenze per l'Italia, ma nessuno sembra ascoltarlo</title>
+      <description>Giorgetti evoca la crisi a breve dell'Ia e le conseguenze per l'Italia, ma nessuno sembra ascoltarlo</description>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">rep-locali:audio:425779788</guid>
+      <itunes:author>Antonio Fraschilla</itunes:author>
+      <itunes:duration>00:22:08</itunes:duration>
+      <itunes:image href="https://www.repstatic.it/video/photo/2026/12/08/1366931/1366931-thumb-spotify-800-wakeup_0812_podcast.jpg" />
+      <enclosure url="https://media.gedidigital.it/repubblicatv/file/2026/12/08/1366931/1366931-mp3-audio-128-wakeup_0812_podcast.mp3" type="audio/mpeg" />
+    </item>
     <item>
       <title>Asse Le Pen-Meloni per cambiare l'Ue, ma sul bilancio emergono i sovranismi e niente intesa</title>
       <description>Asse Le Pen-Meloni per cambiare l'Ue, ma sul bilancio emergono i sovranismi e niente intesa</description>
