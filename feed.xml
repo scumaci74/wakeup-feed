@@ -6,7 +6,7 @@
     <description>Feed RSS personale non ufficiale di Wake Up di Repubblica.</description>
     <language>it-IT</language>
     <copyright>Contenuti GEDI / la Repubblica</copyright>
-    <lastBuildDate>Wed, 09 Dec 2026 07:15:36 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 07:15:40 +0000</lastBuildDate>
     <itunes:author>Antonio Fraschilla</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -17,6 +17,16 @@
       <title>Wake Up - La rassegna che sveglia gli italiani</title>
       <link>https://www.repubblica.it/rubriche/wake-up/2026/11/23/rubrica/wake_up_-_la_rassegna_che_sveglia_gli_italiani-425738372/</link>
     </image>
+    <item>
+      <title>Le leader dell'estrema destra Ue Weidel e Le Pen avvisano Meloni: con noi basta soldi all'Italia</title>
+      <description>Le leader dell'estrema destra Ue Weidel e Le Pen avvisano Meloni: con noi basta soldi all'Italia</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">rep-locali:audio:425784324</guid>
+      <itunes:author>Antonio Fraschilla</itunes:author>
+      <itunes:duration>00:22:16</itunes:duration>
+      <itunes:image href="https://www.repstatic.it/video/photo/2026/12/10/1367872/1367872-thumb-spotify-800-wakeup_1012_podcast.jpg" />
+      <enclosure url="https://media.gedidigital.it/repubblicatv/file/2026/12/10/1367872/1367872-mp3-audio-128-wakeup_1012_podcast.mp3" type="audio/mpeg" />
+    </item>
     <item>
       <title>In Ue soffia vento di destra e famiglie e imprese segnano debiti record: ma noi parliamo di condono</title>
       <description>In Ue soffia vento di destra e famiglie e imprese segnano debiti record: ma noi parliamo di condono</description>
