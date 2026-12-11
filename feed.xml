@@ -6,7 +6,7 @@
     <description>Feed RSS personale non ufficiale di Wake Up di Repubblica.</description>
     <language>it-IT</language>
     <copyright>Contenuti GEDI / la Repubblica</copyright>
-    <lastBuildDate>Thu, 10 Dec 2026 07:15:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 07:15:37 +0000</lastBuildDate>
     <itunes:author>Antonio Fraschilla</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -17,6 +17,16 @@
       <title>Wake Up - La rassegna che sveglia gli italiani</title>
       <link>https://www.repubblica.it/rubriche/wake-up/2026/11/23/rubrica/wake_up_-_la_rassegna_che_sveglia_gli_italiani-425738372/</link>
     </image>
+    <item>
+      <title>Gli aiuti a Kiev spaccano governo e campo largo mentre Putin evoca l'atomica</title>
+      <description>Gli aiuti a Kiev spaccano governo e campo largo mentre Putin evoca l'atomica</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="false">rep-locali:audio:425787139</guid>
+      <itunes:author>Antonio Fraschilla</itunes:author>
+      <itunes:duration>00:21:06</itunes:duration>
+      <itunes:image href="https://www.repstatic.it/video/photo/2026/12/11/1368409/1368409-thumb-spotify-800-wakeup_1112_podcast.jpg" />
+      <enclosure url="https://media.gedidigital.it/repubblicatv/file/2026/12/11/1368409/1368409-mp3-audio-128-wakeup_1112_podcast_1.mp3" type="audio/mpeg" />
+    </item>
     <item>
       <title>Le leader dell'estrema destra Ue Weidel e Le Pen avvisano Meloni: con noi basta soldi all'Italia</title>
       <description>Le leader dell'estrema destra Ue Weidel e Le Pen avvisano Meloni: con noi basta soldi all'Italia</description>
